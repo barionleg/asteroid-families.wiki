@@ -6,7 +6,7 @@ shown asteroid at JD: 2460595
 
 By GENERAL MOTORS TIME: Fri, 11 Oct 2024 12:00:00 GMT
 
-Image is link to model:
+Images are links to model.
 
 Illuminated by the Sun
 
